@@ -12,6 +12,19 @@ No unreleased changes yet.
 
 ---
 
+## [1.2.5] - 2026-11-29
+
+### Improved
+- Improved SEO titles and meta descriptions across documentation pages.
+- Improved heading hierarchy and page structure throughout the website.
+- Improved wording, readability, and consistency across documentation.
+- Updated the About, Contact, Credits, and Disclaimer pages.
+- Improved contact links and external resource references.
+- Improved descriptions of the project's purpose, contributions, and independence.
+- Updated documentation to provide clearer information for search engines and visitors.
+
+---
+
 ## [1.2.4] - 2026-10-11
 
 ### Added
@@ -205,7 +218,8 @@ The first public release of **Akcent Docs**.
 
 | Version | Status | Release Date | Description |
 |---|---|---|---|
-| **1.2.4** | ✅ Current | 2026-10-11 | Page entrance animation and code-block copy button styling |
+| **1.2.5** | ✅ Released | 2026-11-29 | SEO improvements and documentation updates |
+| **1.2.4** | 📦 Stable | 2026-10-11 | Page entrance animation and code-block copy button styling |
 | **1.2.3** | 📦 Stable | 2026-09-28 | Downloadable Wikitext Formatting Guide and Reference Library fixes |
 | **1.2.2** | 📦 Stable | 2026-09-21 | Discord server connection and roadmap update |
 | **1.2.1** | 📦 Stable | 2026-09-05 | Spelling and repository improvements |
@@ -244,29 +258,40 @@ The first public release of **Akcent Docs**.
 - ✅ Updated package and homepage version information.
 - ✅ Completed production build and release preparation.
 
-### Version 1.2.5 — Planned
+### Version 1.2.5 — Released
 
-#### Documentation Improvements
-- ⬜ Add information about highlighting Wiki syntax.
-- ⬜ Add information about Menu Infobox.
-- ⬜ Make additional polish and usability improvements based on v1.2.4.
+#### SEO Improvements
+- ✅ Updated SEO titles and meta descriptions across documentation pages.
+- ✅ Improved heading hierarchy and page structure.
+- ✅ Improved page wording and readability.
+- ✅ Updated About, Contact, Credits, and Disclaimer.
+- ✅ Reviewed sitemap and robots.txt.
+- ✅ Completed production build and released v1.2.5.
 
 ### Version 1.3.0 — Planned
 
 #### Advanced Reference Library
 - ⬜ Create an Advanced Reference Library for more detailed editing resources.
 - ⬜ Add a guide on editing Build Mode content.
-- ⬜ Move selected advanced topics and resources from the main Reference Library into the Advanced Reference Library.
-- ⬜ Reorganize Menu Infobox information and Roblox API documentation into appropriate sections.
+- ⬜ Move selected advanced topics and resources into appropriate sections.
+- ⬜ Reorganise Menu Infobox information.
+- ⬜ Reorganise Roblox API documentation.
 - ⬜ Update images and examples throughout the documentation.
-- ⬜ Improve navigation between the main Reference Library and the Advanced Reference Library.
-- ⬜ Review the overall documentation structure and improve usability.
+- ⬜ Improve navigation between the main Reference Library and advanced resources.
+- ⬜ Review the overall documentation structure and usability.
+
+### Version 2.0.0 — Planned
+
+#### Restaurant Tycoon 3 Wiki Hub
+- ⬜ Transform Akcent Docs into a broader Restaurant Tycoon 3 Wiki Hub.
+- ⬜ Expand the available community resources.
+- ⬜ Introduce additional wiki-related documentation and features.
+- ⬜ Improve the organisation and accessibility of community information.
 
 ### Future — Under Consideration
 - Explore more community-contributed guides.
 - Add additional useful editing examples.
 - Continue improving documentation based on community feedback.
-- Explore turning Akcent Docs into a community hub.
 - Consider an AI assistant for helping users with Wikitext and Restaurant Tycoon 3 Wiki editing.
 
 ---
