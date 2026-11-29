@@ -268,6 +268,36 @@ The first public release of **Akcent Docs**.
 - ✅ Reviewed sitemap and robots.txt.
 - ✅ Completed production build and released v1.2.5.
 
+### Version 1.2.6 — Planned
+
+#### Image Sourcing
+- ⬜ Add information on sourcing images using external repositories.
+- ⬜ Create a guide for using Bloxdump.
+- ⬜ Create a guide for using Fleaasion.
+- ⬜ Explain how to identify and obtain usable image resources.
+- ⬜ Include relevant examples and visual references.
+
+### Version 1.2.7 — Planned
+
+#### Image Implementation
+- ⬜ Add information on uploading images to the wiki.
+- ⬜ Explain how to label and name images.
+- ⬜ Explain how to make uploaded images usable within wiki pages.
+- ⬜ Include examples of image implementation.
+- ⬜ Add screenshots and visual instructions.
+
+### Version 1.2.8 — Planned
+
+#### Wiki Module Information
+- ⬜ Explain how to add items to `Module:Buildmode`.
+- ⬜ Explain how to add items to food-related modules.
+- ⬜ Explain how to add items to country-related modules.
+- ⬜ Include relevant examples and code references.
+
+### Version 1.2.9 — To Be Determined
+- ⬜ Reserve this release for additional information and documentation improvements.
+- ⬜ Finalise the release scope during development planning.
+
 ### Version 1.3.0 — Planned
 
 #### Advanced Reference Library
@@ -276,23 +306,32 @@ The first public release of **Akcent Docs**.
 - ⬜ Move selected advanced topics and resources into appropriate sections.
 - ⬜ Reorganise Menu Infobox information.
 - ⬜ Reorganise Roblox API documentation.
-- ⬜ Update images and examples throughout the documentation.
-- ⬜ Improve navigation between the main Reference Library and advanced resources.
+- ⬜ Add more images and visual examples throughout the documentation.
+- ⬜ Improve navigation between the main Reference Library and Advanced Reference Library.
+
+#### Website Design and Aesthetics
+- ⬜ Reduce excessive empty space on the sides of the website.
+- ⬜ Improve content width and page layout.
+- ⬜ Move away from the default Git repository-like appearance.
+- ⬜ Develop a more polished and distinctive visual identity.
+- ⬜ Improve the overall aesthetics and consistency of the website.
 - ⬜ Review the overall documentation structure and usability.
 
 ### Version 2.0.0 — Planned
 
-#### Restaurant Tycoon 3 Wiki Hub
-- ⬜ Transform Akcent Docs into a broader Restaurant Tycoon 3 Wiki Hub.
-- ⬜ Expand the available community resources.
-- ⬜ Introduce additional wiki-related documentation and features.
+#### Akcent Docs — Multi-Wiki Documentation Hub
+- ⬜ Transform Akcent Docs into a central hub for multiple wiki portals.
+- ⬜ Introduce dedicated portals tailored to individual wikis.
+- ⬜ Allow each portal to have documentation and resources suited to its wiki's needs.
+- ⬜ Expand available wiki-related resources and features.
 - ⬜ Improve the organisation and accessibility of community information.
+- ⬜ Establish a central navigation system connecting the different portals.
 
 ### Future — Under Consideration
 - Explore more community-contributed guides.
 - Add additional useful editing examples.
 - Continue improving documentation based on community feedback.
-- Consider an AI assistant for helping users with Wikitext and Restaurant Tycoon 3 Wiki editing.
+- Consider an AI assistant for helping users with Wikitext and wiki editing.
 
 ---
 
