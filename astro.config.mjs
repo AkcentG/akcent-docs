@@ -68,6 +68,7 @@ components: {
             { label: 'About', link: '/about/' },
             { label: 'Contact', link: '/contact/' },
             { label: 'Disclaimer', link: '/disclaimer/' },
+            { label: 'Copyright Information', link: '/copyright/' },
           ],
         },
       ],
