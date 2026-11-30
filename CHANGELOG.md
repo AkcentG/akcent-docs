@@ -218,16 +218,17 @@ The first public release of **Akcent Docs**.
 
 | Version | Status | Release Date | Description |
 |---|---|---|---|
+| **1.2.6** | ⚠️ In progress | 2026-11-XX | Image Sourcing Guides |
 | **1.2.5** | ✅ Released | 2026-11-29 | SEO improvements and documentation updates |
 | **1.2.4** | 📦 Stable | 2026-10-11 | Page entrance animation and code-block copy button styling |
 | **1.2.3** | 📦 Stable | 2026-09-28 | Downloadable Wikitext Formatting Guide and Reference Library fixes |
 | **1.2.2** | 📦 Stable | 2026-09-21 | Discord server connection and roadmap update |
 | **1.2.1** | 📦 Stable | 2026-09-05 | Spelling and repository improvements |
 | **1.2.0** | 📦 Stable | 2026-09-04 | Roblox API, screenshot guides, and Reference Library improvements |
-| **1.1.2** | 📦 Stable | 2026-08-03 | Visual and repository improvements |
-| **1.1.1** | 📦 Stable | 2026-07-29 | Reduced emoji usage |
-| **1.1.0** | 📦 Stable | 2026-07-28 | Homepage improvements, build fixes, and documentation updates |
-| **1.0.0** | 📦 Stable | 2026-07-16 | Initial public release |
+| **1.1.2** | ❌ Outdated | 2026-08-03 | Visual and repository improvements |
+| **1.1.1** | ❌ Outdated | 2026-07-29 | Reduced emoji usage |
+| **1.1.0** | ❌ Outdated | 2026-07-28 | Homepage improvements, build fixes, and documentation updates |
+| **1.0.0** | ❌ Outdated | 2026-07-16 | Initial public release |
 
 ---
 
