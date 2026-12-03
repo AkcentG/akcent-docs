@@ -36,10 +36,10 @@ export default defineConfig({
 
       customCss: ['./src/styles/custom.css'],
 
-components: {
-  Head: './src/components/Head.astro',
-  PageFrame: './src/components/PageFrame.astro',
-},
+      components: {
+        Head: './src/components/Head.astro',
+        PageFrame: './src/components/PageFrame.astro',
+      },
 
       sidebar: [
         {
@@ -64,6 +64,24 @@ components: {
           collapsed: false,
           items: [
             { label: 'Reference Library', link: '/reference-library/' },
+            {
+              label: 'Image Sourcing',
+              collapsed: true,
+              items: [
+                {
+                  label: 'Overview',
+                  link: '/reference-library/image-sourcing/',
+                },
+                {
+                  label: 'BloxDump',
+                  link: '/reference-library/image-sourcing/blox-dump/',
+                },
+                {
+                  label: 'Fleasion',
+                  link: '/reference-library/image-sourcing/fleasion/',
+                },
+              ],
+            },
             { label: 'Credits', link: '/credits/' },
             { label: 'About', link: '/about/' },
             { label: 'Contact', link: '/contact/' },

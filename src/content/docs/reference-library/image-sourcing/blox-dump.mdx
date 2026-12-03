@@ -1,0 +1,79 @@
+
+---
+title: BloxDump
+description: A practical guide to downloading and using BloxDump to collect Roblox assets.
+---
+
+# BloxDump – Image and Asset Sourcing Guide
+<img src="/screenshots/bloxdump-logo.png" alt="BloxDump logo" width="375" />
+
+## 1. Introduction
+    
+BloxDump is a program that scans Roblox's CDN cache and converts recognised files into usable formats. It can help users collect assets that Roblox downloads while playing an experience, including images, textures, fonts and 3D models.
+
+**Official repository:** [BloxDump on GitHub](https://github.com/EmK530/BloxDump)
+
+## 2. Downloading and Installing
+
+1. Open the [BloxDump GitHub repository](https://github.com/EmK530/BloxDump).
+2. Navigate to the **Releases** page.
+3. Download a version from the official Releases page.
+4. Extract the downloaded files into a suitable folder.
+5. Keep the extracted program files together, as BloxDump creates additional folders for dumped assets.
+
+## 3. Starting BloxDump
+
+1. Open the folder where you extracted BloxDump.
+2. Run `BloxDump.exe`.
+3. When prompted, choose whether to clear the existing cache.
+4. Allow BloxDump to run while Roblox downloads new assets.
+
+BloxDump detects new cache files and dumps recognised assets in real time.
+![BloxDump console showing asset processing](/screenshots/bloxdump-console.png)
+
+### Why should the cache be cleared?
+
+The cache can contain files from previous Roblox sessions. Clearing it helps prevent older assets from being collected alongside the new assets you want to find.
+
+**Note:** The startup prompt is the cache-clearing method documented in the official README. Other manual cache controls are not documented there.
+
+## 4. Supported File Types
+
+BloxDump can recognise and convert several types of Roblox assets:
+
+| Asset type | Output format |
+|---|---|
+| 2D textures | PNG, JFIF, WebP |
+| 3D textures | KTX converted to PNG |
+| Fonts | TTF |
+| Meshes | OBJ |
+| Sounds | OGG |
+| Videos | WEBM |
+| Translations | JSON |
+| Roblox models | RBXM |
+
+## 5. Finding and Using Dumped Images
+
+1. Start BloxDump before collecting the assets you need.
+2. Open Roblox and enter the relevant experience.
+3. Allow the experience's assets to load.
+4. Check the folders created by BloxDump for dumped files.
+5. Identify the images you need and check that they are clear and relevant.
+6. Keep useful files organised so they can be found later.
+
+The exact folder structure and file locations are not specified in the repository's README, so they may depend on the version or setup.
+
+## 6. Troubleshooting and Important Notes
+
+- Download BloxDump only from its official GitHub repository.
+- Keep the extracted program files together.
+- Clear the cache before a new collection session to reduce older assets being included.
+- Not every collected file will necessarily be useful as a wiki image.
+- If assets are not appearing, check that Roblox is downloading new assets while BloxDump is running.
+- Finding or extracting an asset does not automatically give permission to republish it. Check relevant permissions and attribution requirements before uploading it to the RT3 Wiki.
+
+## 7. Source
+
+This guide is based on the official BloxDump repository and its README.
+
+[BloxDump – GitHub Repository](https://github.com/EmK530/BloxDump)

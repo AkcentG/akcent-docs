@@ -12,6 +12,21 @@ No unreleased changes yet.
 
 ---
 
+## [1.2.6] - 2026-12-03
+
+### Added
+- Added a dedicated Image Sourcing section to the Reference Library.
+- Added a BloxDump guide with installation information, supported file types, and visual references.
+- Added a Fleasion guide covering its documented features, cache management, and current availability.
+- Added application logos and screenshots to improve the guides.
+
+### Improved
+- Improved Reference Library navigation with links to the Image Sourcing guides.
+- Added dedicated sidebar navigation for Image Sourcing, BloxDump, and Fleasion.
+- Improved the presentation and accessibility of the new documentation pages.
+
+---
+
 ## [1.2.5] - 2026-11-29
 
 ### Improved
@@ -218,8 +233,8 @@ The first public release of **Akcent Docs**.
 
 | Version | Status | Release Date | Description |
 |---|---|---|---|
-| **1.2.6** | ⚠️ In progress | 2026-11-XX | Image Sourcing Guides |
-| **1.2.5** | ✅ Released | 2026-11-29 | SEO improvements and documentation updates |
+| **1.2.6** | ✅ Released | 2026-12-XX | Image Sourcing Guides |
+| **1.2.5** | 📦 Stable | 2026-11-29 | SEO improvements and documentation updates |
 | **1.2.4** | 📦 Stable | 2026-10-11 | Page entrance animation and code-block copy button styling |
 | **1.2.3** | 📦 Stable | 2026-09-28 | Downloadable Wikitext Formatting Guide and Reference Library fixes |
 | **1.2.2** | 📦 Stable | 2026-09-21 | Discord server connection and roadmap update |
@@ -269,14 +284,17 @@ The first public release of **Akcent Docs**.
 - ✅ Reviewed sitemap and robots.txt.
 - ✅ Completed production build and released v1.2.5.
 
-### Version 1.2.6 — Planned
+### Version 1.2.6 — Released
 
 #### Image Sourcing
-- ⬜ Add information on sourcing images using external repositories.
-- ⬜ Create a guide for using Bloxdump.
-- ⬜ Create a guide for using Fleaasion.
-- ⬜ Explain how to identify and obtain usable image resources.
-- ⬜ Include relevant examples and visual references.
+- ✅ Added information on sourcing images using external repositories.
+- ✅ Created a guide for BloxDump.
+- ✅ Created a guide for Fleasion.
+- ✅ Documented supported features and relevant information.
+- ✅ Included application logos, screenshots, and visual references.
+- ✅ Added Image Sourcing to the Reference Library.
+- ✅ Added dedicated sidebar navigation.
+- ✅ Completed production build and release preparation.
 
 ### Version 1.2.7 — Planned
 

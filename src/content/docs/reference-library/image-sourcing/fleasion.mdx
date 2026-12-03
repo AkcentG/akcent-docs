@@ -1,0 +1,117 @@
+
+---
+title: Fleasion
+description: A guide to Fleasion's asset replacement and cache management features.
+---
+
+# Fleasion – Asset Replacement and Cache Guide
+![Fleasion logo](/screenshots/fleasion-logo.png)
+
+## 1. Introduction
+
+Fleasion is a third-party tool designed to replace Roblox game assets in real time. It uses a local proxy to manage asset replacements and includes features for collecting, viewing and exporting assets.
+
+It supports Windows, macOS and Linux (Sober).
+
+**Official repository:** [Fleasion on GitHub](https://github.com/fleasion/Fleasion)
+
+:::caution[Current Availability]
+According to the current official Fleasion README, Roblox has patched Fleasion and it currently does not work. There is no estimated time for a fix.
+
+The instructions below describe its documented workflow and are provided for reference. They should not be treated as currently working instructions.
+:::
+
+## 2. Downloading and Installing
+
+When Fleasion becomes compatible again:
+
+1. Open the [official Fleasion GitHub repository](https://github.com/fleasion/Fleasion).
+2. Navigate to the **Releases** page.
+3. Download the latest available build.
+4. Follow the installation instructions provided with that release.
+
+The official README states that Python is not required for installation.
+
+**Important:** Only download Fleasion from its official repository.
+
+## 3. Using the Asset Replacer
+
+The documented workflow is:
+
+1. Launch Fleasion.
+2. Open the **Replacer** tab.
+3. Add the asset replacements you want to use.
+4. Clear the cache so Roblox downloads the assets again through the proxy.
+5. Launch Roblox.
+
+The Replacer allows users to configure replacement assets for supported game content.
+![Fleasion application dashboard](/screenshots/fleasion-dashboard.png)
+
+## 4. Cache Management
+
+Fleasion includes several documented cache management options.
+
+### Clear Cache on Launch
+
+This setting is enabled by default. It closes Roblox and deletes `rbx-storage.db` when the proxy starts.
+
+### Auto Delete Cache on Exit
+
+This setting is also enabled by default. It deletes the cache database when Roblox closes.
+
+### Manual Cache Deletion
+
+Users can manually delete the cache through Fleasion's system tray menu.
+
+The tray menu includes:
+
+- Dashboard
+- Delete Cache
+- Logs
+- About
+- Settings
+
+### Why is clearing the cache important?
+
+Roblox may continue using previously downloaded assets from its cache. Clearing the cache allows Roblox to download assets again, which is important when changing replacements.
+
+## 5. Cache Scraper
+
+Fleasion includes a cache scraper that captures assets downloaded by Roblox while playing.
+
+According to its documentation, the scraper can:
+
+- Capture downloaded assets.
+- Track assets and their CDN information.
+- Convert KTX textures into PNG images.
+- Work with texture packs.
+- Convert supported models to and from OBJ format.
+
+The scraper can be enabled through the Dashboard and runs in the background.
+
+## 6. Cache Viewer and Exporting
+
+Fleasion also includes a Cache Viewer.
+
+Its documented features include:
+
+- Browsing collected assets.
+- Searching and filtering assets.
+- Previewing supported files.
+- Exporting assets for later use.
+
+This can help users identify relevant assets without manually sorting through every collected file.
+
+## 7. Troubleshooting and Important Notes
+
+- Check the official repository for compatibility updates.
+- Do not assume the tool works with the current Roblox version.
+- Use official releases rather than unofficial downloads.
+- Cache clearing may cause Roblox to download assets again.
+- Check the source and usage permissions of assets before republishing them on the RT3 Wiki.
+
+## 8. Source
+
+This guide is based on the official Fleasion repository and its README.
+
+[Fleasion – GitHub Repository](https://github.com/fleasion/Fleasion)
