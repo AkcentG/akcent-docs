@@ -12,21 +12,6 @@ No unreleased changes yet.
 
 ---
 
-## [1.2.7] - 2026-12-06
-
-### Added
-- Added an Image Uploading section to the Reference Library.
-- Added step-by-step instructions for uploading images to the Restaurant Tycoon 3 Wiki.
-- Added a screenshot of the wiki's image upload interface.
-- Added a link to the RT3 Wiki Image Upload Guide.
-- Added guidance and examples for image filenames, categories, and recommended image types.
-
-### Improved
-- Expanded image quality and upload preparation guidance.
-- Improved navigation to image uploading information through the Reference Library's Quick Reference section.
-
----
-
 ## [1.2.6] - 2026-12-03
 
 ### Added
@@ -248,8 +233,7 @@ The first public release of **Akcent Docs**.
 
 | Version | Status | Release Date | Description |
 |---|---|---|---|
-| **1.2.7** | ✅ Released | 2026-12-06 | Image uploading instructions and Reference Library improvements |
-| **1.2.6** | 📦 Stable | 2026-12-03 | Image Sourcing Guides |
+| **1.2.6** | ✅ Released | 2026-12-XX | Image Sourcing Guides |
 | **1.2.5** | 📦 Stable | 2026-11-29 | SEO improvements and documentation updates |
 | **1.2.4** | 📦 Stable | 2026-10-11 | Page entrance animation and code-block copy button styling |
 | **1.2.3** | 📦 Stable | 2026-09-28 | Downloadable Wikitext Formatting Guide and Reference Library fixes |
@@ -312,15 +296,14 @@ The first public release of **Akcent Docs**.
 - ✅ Added dedicated sidebar navigation.
 - ✅ Completed production build and release preparation.
 
-### Version 1.2.7 — Released
+### Version 1.2.7 — Planned
 
 #### Image Implementation
-- ✅ Added information on uploading images to the wiki.
-- ✅ Explained image naming and categorization.
-- ✅ Added a link to the RT3 Wiki Image Upload Guide.
-- ✅ Added a screenshot of the image upload interface.
-- ✅ Expanded image quality guidance and recommended image types.
-- ✅ Completed local development testing.
+- ⬜ Add information on uploading images to the wiki.
+- ⬜ Explain how to label and name images.
+- ⬜ Explain how to make uploaded images usable within wiki pages.
+- ⬜ Include examples of image implementation.
+- ⬜ Add screenshots and visual instructions.
 
 ### Version 1.2.8 — Planned
 
