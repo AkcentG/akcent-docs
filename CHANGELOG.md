@@ -12,6 +12,23 @@ No unreleased changes yet.
 
 ---
 
+## [1.2.7] - 2026-12-06
+
+### Added
+- Added a dedicated Image Uploading section to the Reference Library.
+- Added instructions for uploading images to the Restaurant Tycoon 3 Wiki.
+- Added guidance on naming and categorising uploaded images.
+- Added examples explaining how to implement uploaded images within wiki pages.
+- Added screenshots and visual references to support the instructions.
+- Added an external link to the [RT3 Wiki Image Upload Guide](https://rt3.ugwiki.org/wiki/Project:Image_Uploads).
+
+### Improved
+- Improved the Reference Library with additional image implementation resources.
+- Improved the clarity of image uploading and implementation instructions.
+- Improved navigation between image-related documentation.
+
+---
+
 ## [1.2.6] - 2026-12-03
 
 ### Added
@@ -233,7 +250,8 @@ The first public release of **Akcent Docs**.
 
 | Version | Status | Release Date | Description |
 |---|---|---|---|
-| **1.2.6** | ✅ Released | 2026-12-XX | Image Sourcing Guides |
+| **1.2.7** | ✅ Released | 2026-12-06 | Image uploading and implementation guides |
+| **1.2.6** | 📦 Stable | 2026-12-03 | Image Sourcing Guides |
 | **1.2.5** | 📦 Stable | 2026-11-29 | SEO improvements and documentation updates |
 | **1.2.4** | 📦 Stable | 2026-10-11 | Page entrance animation and code-block copy button styling |
 | **1.2.3** | 📦 Stable | 2026-09-28 | Downloadable Wikitext Formatting Guide and Reference Library fixes |
@@ -296,14 +314,18 @@ The first public release of **Akcent Docs**.
 - ✅ Added dedicated sidebar navigation.
 - ✅ Completed production build and release preparation.
 
-### Version 1.2.7 — Planned
+### Version 1.2.7 — Released
 
 #### Image Implementation
-- ⬜ Add information on uploading images to the wiki.
-- ⬜ Explain how to label and name images.
-- ⬜ Explain how to make uploaded images usable within wiki pages.
-- ⬜ Include examples of image implementation.
-- ⬜ Add screenshots and visual instructions.
+- ✅ Added information on uploading images to the wiki.
+- ✅ Explained how to label and name uploaded images.
+- ✅ Explained how to make uploaded images usable within wiki pages.
+- ✅ Included examples of image implementation.
+- ✅ Added screenshots and visual instructions.
+- ✅ Added a link to the RT3 Wiki Image Upload Guide.
+- ✅ Added Image Uploading to the Reference Library.
+- ✅ Completed production build and release preparation.
+- ✅ Released v1.2.7.
 
 ### Version 1.2.8 — Planned
 
