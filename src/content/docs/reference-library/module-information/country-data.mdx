@@ -1,0 +1,71 @@
+---
+title: How to Add Country Data
+description: Learn how to add countries, food lists, and event data to the Restaurant Tycoon 3 Wiki country data module.
+---
+
+# How to Add Country Data
+
+This guide explains how to add or edit country information in [Module:Country_Data](https://rt3.ugwiki.org/wiki/Module:Country_Data).
+
+## 1. Open the module
+
+1. Open [Module:Country_Data](https://rt3.ugwiki.org/wiki/Module:Country_Data).
+2. Select **Edit source**.
+3. Find the `data.countries` section.
+
+## 2. Understand a country entry
+
+Country entries can include a continent and lists of food items:
+
+- `continent`
+- `starters`
+- `mains`
+- `desserts`
+
+For example:
+
+```lua
+["India"] = {
+    continent = "Asia",
+    starters = {"Chapati", "Momo", "Naan", "Samosa"},
+    mains = {"Biryani", "Butter Chicken", "Chicken Curry"},
+    desserts = {"Gulab Jamun", "Ice Cream"},
+},
+```
+
+Use an existing country entry as your template. The fields can vary between entries, so follow the structure of a similar country rather than assuming every entry is identical.
+
+## 3. Add a new country
+
+1. Copy an existing country entry.
+2. Change the country name.
+3. Update the continent and food lists using the correct information.
+4. Place the entry in the appropriate alphabetical position.
+5. Check that commas and braces match the surrounding entries.
+
+If you are only adding a dish to a country that already exists, edit the correct list in that country's entry. Do not create a second entry for the same country.
+
+## 4. Add or edit event data
+
+The module also contains event-related entries. Depending on the event, these may use fields such as:
+
+- `type`
+- `icon`
+- `currency`
+- `menu`
+- `starters`, `mains`, or `desserts`
+- `unlockMethod`
+
+Copy an existing event entry that is similar to the one you are editing. Keep its structure and only change the values that apply to the event.
+
+## 5. Save and check
+
+1. Check that the entry is in the correct section.
+2. Make sure food names match the corresponding menu entries.
+3. Check commas, braces, and quotation marks.
+4. Save your changes.
+5. Reopen the module and check that the entry is displayed correctly.
+
+## Important
+
+Country and event entries do not all use exactly the same fields. Always use a similar existing entry as your reference. This guide covers editing data entries, not changing the module's Lua logic.
