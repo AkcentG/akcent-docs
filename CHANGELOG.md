@@ -330,10 +330,10 @@ The first public release of **Akcent Docs**.
 ### Version 1.2.8 — Planned
 
 #### Wiki Module Information
-- ⬜ Explain how to add items to `Module:Buildmode`.
-- ⬜ Explain how to add items to food-related modules.
-- ⬜ Explain how to add items to country-related modules.
-- ⬜ Include relevant examples and code references.
+- ✅ Added a guide for adding items to `Module:BuildItems`.
+- ✅ Added a guide for adding ingredients, dishes, and drinks to `Module:Menu_Data`.
+- ✅ Added a guide for editing country and event entries in `Module:Country_Data`.
+- ✅ Included relevant examples and links to the source modules.
 
 ### Version 1.2.9 — To Be Determined
 - ⬜ Reserve this release for additional information and documentation improvements.
