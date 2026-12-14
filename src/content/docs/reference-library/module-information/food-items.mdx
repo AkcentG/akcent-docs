@@ -1,0 +1,91 @@
+---
+title: How to Add Food Items
+description: Learn how to add ingredients, dishes, and drinks to the Restaurant Tycoon 3 Wiki menu data module.
+---
+
+# How to Add Food Items
+
+This guide explains how to add food information to [Module:Menu_Data](https://rt3.ugwiki.org/wiki/Module:Menu_Data).
+
+## 1. Open the module
+
+1. Open [Module:Menu_Data](https://rt3.ugwiki.org/wiki/Module:Menu_Data).
+2. Select **Edit source**.
+3. Find the section for the type of item you want to add:
+   - `ingredients`
+   - `dishes`
+   - `drinks`
+
+## 2. Choose the correct section
+
+Each section uses different information.
+
+- **Ingredients** commonly use `shop`, `price`, and `image`.
+- **Dishes** can include `course`, `origins`, `ingredients`, `unboosted`, `boosted`, `instructions`, `equipment`, `tableware`, and `cutlery`. Some entries also contain extra information such as `rarity` or event-related fields.
+- **Drinks** can include `machine`, `ingredients`, `instructions`, `equipment`, `unboosted`, `boosted`, and `baristaLevel`.
+
+Use a nearby entry of the same type as your template. Not every entry has exactly the same optional fields.
+
+## 3. Copy and edit an entry
+
+For example, an ingredient entry can look like this:
+
+```lua
+["Sugar"] = {
+    shop = "[[Bakery]], [[Supermarket]]",
+    price = 20,
+    image = "Sugar.png"
+},
+```
+
+A dish entry can look like this:
+
+```lua
+["Cheeseburger"] = {
+    course = "Main",
+    origins = {"UnitedStates", "Germany", "Canada"},
+    ingredients = {
+        ["Cheese"] = 1,
+        ["Beef"] = 2,
+        ["Bread"] = 1,
+    },
+    unboosted = 8,
+    boosted = 12,
+    instructions = {"Chop", "Fry"},
+    equipment = {"Kitchen", "Oven"},
+    tableware = "Plate",
+    cutlery = "Hands",
+    rarity = "Common"
+},
+```
+
+A drink entry can look like this:
+
+```lua
+["Water"] = {
+    machine = "Drinks Machine",
+    ingredients = {
+        ["Ice"] = 3
+    },
+    instructions = {"Fill"},
+    equipment = {"Kitchen", "Oven"},
+    unboosted = 3,
+    boosted = 6,
+    iswas = "is",
+    baristaLevel = 0
+},
+```
+
+Replace the example values with the correct information for the new item. Keep field names and formatting consistent with similar entries in the module.
+
+## 4. Save and check
+
+1. Check that the entry is in the correct section.
+2. Check spelling and make sure referenced ingredients, equipment, and other names match the module.
+3. Make sure commas and braces are in the correct places.
+4. Save your changes.
+5. Reopen the module and check that the entry is displayed correctly.
+
+## Important
+
+Use an existing entry as your guide, especially for optional fields. This guide covers adding entries; it does not explain how to change the module's underlying Lua code.
