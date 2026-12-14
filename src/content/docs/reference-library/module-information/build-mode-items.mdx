@@ -1,0 +1,39 @@
+---
+title: How to Add Build Mode Items
+description: Learn how to add or edit Build Mode item entries in the Restaurant Tycoon 3 Wiki module.
+---
+
+# How to Add Build Mode Items
+
+This guide explains how to add or edit an item in the [Build Items module](https://rt3.ugwiki.org/wiki/Module:BuildItems).
+
+## 1. Open the module
+
+1. Open [Module:BuildItems](https://rt3.ugwiki.org/wiki/Module:BuildItems) on the RT3 Wiki.
+2. Select **Edit source**.
+3. Find the category where the item belongs, such as Tables, Chairs, Kitchen, Bathroom, Art, Lights, Walls, Doors, Windows, Floor, Roof, or Stairs.
+
+## 2. Copy an existing entry
+
+Find an item in the correct category and copy its entry. Use an existing entry as your template so that the formatting stays consistent.
+
+A simple entry follows this pattern:
+
+```lua
+{"Item Name", 100},
+```
+
+Replace the item name and number with the correct values for the new item. Keep the comma and braces in place, and follow the format used by nearby entries.
+
+**Tip:** Do not guess the second value. Check a reliable source or ask someone familiar with the module if you are unsure.
+
+## 3. Save and check
+
+1. Check that the new entry is inside the correct category.
+2. Make sure the entry follows the same formatting as the surrounding items.
+3. Save your changes.
+4. Reopen the module and confirm that the entry appears correctly.
+
+## Important
+
+This guide covers adding or editing entries in existing categories. It does not explain how to create new categories or change the module's Lua logic.
