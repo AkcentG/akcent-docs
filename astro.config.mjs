@@ -82,6 +82,24 @@ export default defineConfig({
                 },
               ],
             },
+            {
+              label: 'Wiki Module Information',
+              collapsed: true,
+              items: [
+                {
+                  label: 'Build Mode Items',
+                  link: '/reference-library/module-information/build-mode-items/',
+                },
+                {
+                  label: 'Food Items',
+                  link: '/reference-library/module-information/food-items/',
+                },
+                {
+                  label: 'Country Data',
+                  link: '/reference-library/module-information/country-data/',
+                },
+              ],
+            },
             { label: 'Credits', link: '/credits/' },
             { label: 'About', link: '/about/' },
             { label: 'Contact', link: '/contact/' },
