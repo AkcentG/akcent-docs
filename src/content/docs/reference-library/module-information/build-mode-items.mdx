@@ -13,6 +13,8 @@ This guide explains how to add or edit an item in the [Build Items module](https
 2. Select **Edit source**.
 3. Find the category where the item belongs, such as Tables, Chairs, Kitchen, Bathroom, Art, Lights, Walls, Doors, Windows, Floor, Roof, or Stairs.
 
+**Tip:** Use `Ctrl + F` to quickly search for a category or item name within the module.
+
 ## 2. Copy an existing entry
 
 Find an item in the correct category and copy its entry. Use an existing entry as your template so that the formatting stays consistent.
@@ -23,9 +25,13 @@ A simple entry follows this pattern:
 {"Item Name", 100},
 ```
 
-Replace the item name and number with the correct values for the new item. Keep the comma and braces in place, and follow the format used by nearby entries.
+- Replace `"Item Name"` with the correct item name.
+- Replace `100` with the item's purchase price in **in-game currency ($)**.
+- Keep the comma and braces in place, and follow the format used by nearby entries.
 
-**Tip:** Do not guess the second value. Check a reliable source or ask someone familiar with the module if you are unsure.
+**Tip:** Do not guess the price. Check a reliable source or ask someone familiar with the module if you are unsure.
+
+**Unknown information:** If no reliable price information can be found, use `?` in your research notes to indicate that the price is unknown. Do not guess or enter `?` as the numerical value in the Lua module. Confirm the correct price before adding the entry.
 
 ## 3. Save and check
 
