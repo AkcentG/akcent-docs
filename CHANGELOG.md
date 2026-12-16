@@ -12,6 +12,24 @@ No unreleased changes yet.
 
 ---
 
+## [1.2.8] - 2026-12-16
+
+### Added
+- Added a dedicated Wiki Module Information section to the Reference Library.
+- Added a guide for adding and editing items in `Module:BuildItems`.
+- Added a guide for adding ingredients, dishes, and drinks in `Module:Menu_Data`.
+- Added a guide for editing country and event entries in `Module:Country_Data`.
+- Added examples and links to the relevant source modules.
+- Added dedicated sidebar navigation for Wiki Module Information.
+
+### Improved
+- Improved the Build Mode Items guide with the `Ctrl + F` keyboard shortcut for finding categories and items.
+- Clarified that Build Mode item values represent in-game purchase prices ($).
+- Added guidance for documenting unknown prices using `?` without guessing or entering invalid Lua values.
+- Improved instructions for new editors working with wiki modules.
+
+---
+
 ## [1.2.7] - 2026-12-06
 
 ### Added
@@ -26,7 +44,6 @@ No unreleased changes yet.
 - Improved the Reference Library with additional image implementation resources.
 - Improved the clarity of image uploading and implementation instructions.
 - Improved navigation between image-related documentation.
-
 ---
 
 ## [1.2.6] - 2026-12-03
