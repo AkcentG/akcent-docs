@@ -1,6 +1,6 @@
 ---
 title: Restaurant Tycoon 3 Wiki Wikitext Reference Library
-description: Explore a practical Wikitext reference library for Restaurant Tycoon 3 Wiki editors, covering text formatting, headings, links, images, image sourcing, image uploads, tables, templates, tabbers, redirects, and Roblox API examples.
+description: Explore a practical Wikitext reference library for Restaurant Tycoon 3 Wiki editors, covering text formatting, headings, links, images, image sourcing, image separation, image uploads, tables, templates, tabbers, redirects, and Roblox API examples.
 ---
 
 # 📖 Reference Library
@@ -32,6 +32,7 @@ Looking for something specific? Jump straight to the section you need.
 - 🌐 **[Roblox API](#roblox-api)** — Retrieve information from Roblox
 - ↪️ **[Redirects](#redirects)** — Redirect one wiki page to another
 - 🗂️ **[Image Sourcing](#image-sourcing)** — Find and collect image assets
+- ✂️ **[Separating Images](#separating-images)** — Split combined images into individual tiles using ImageMagick
 - 🧩 **[Wiki Module Information](#wiki-module-information)** — Add and edit module data
 - 📤 **[Uploading Images](#uploading-images)** — Upload, name, and categorize image files
 
@@ -140,10 +141,109 @@ Explore the available tutorials:
 | [Image Sourcing Introduction](/reference-library/image-sourcing/) | Learn about finding and preparing image assets. |
 | [BloxDump Guide](/reference-library/image-sourcing/blox-dump/) | Learn how to collect and convert Roblox assets using BloxDump. |
 | [Fleasion Guide](/reference-library/image-sourcing/fleasion/) | Explore Fleasion's asset replacement and cache management features. |
+| [Separating Images](#separating-images) | Split combined image assets into individual tiles using ImageMagick. |
 
 **Important:** Fleasion is currently unavailable due to a Roblox update. Check its guide for the latest documented status.
 
 Always check the source and usage permissions of assets before uploading them to the wiki.
+
+---
+
+## ✂️ Separating Images
+
+Some game assets contain multiple individual images combined into a single image file. These images can be separated using **ImageMagick**, an open-source image-processing tool.
+
+For Restaurant Tycoon 3 assets arranged in a regular grid of 128 × 128 pixel tiles, the following method can be used.
+
+### External Resources
+
+- [ImageMagick GitHub Repository](https://github.com/imagemagick/imagemagick)
+- [ImageMagick Official Website](https://imagemagick.org/)
+
+### Step 1 — Install ImageMagick
+
+Install ImageMagick for Windows using the official website.
+
+During installation, ensure that the command-line tools are available in your system PATH.
+
+To check whether ImageMagick has been installed correctly, open Command Prompt (CMD) and run:
+
+```cmd
+magick -version
+```
+
+If ImageMagick is installed correctly, its version information should appear.
+
+### Step 2 — Prepare the Image
+
+1. Download or locate the image you want to separate.
+2. Move the image into your Downloads folder.
+3. Rename the image to `image.png`.
+4. Ensure that the image is actually in PNG format.
+
+### Step 3 — Open Command Prompt
+
+Open **Command Prompt (CMD)** and navigate to your Downloads folder using the following command:
+
+```cmd
+cd /d "%USERPROFILE%\Downloads"
+```
+
+### Step 4 — Separate the Image
+
+Run the following command:
+
+```cmd
+magick image.png -crop 128x128 +repage +adjoin tile_%d.png
+```
+
+This command separates the original image into individual tiles measuring 128 × 128 pixels.
+
+### Understanding the Command
+
+| Command | Function |
+|---|---|
+| `magick` | Runs ImageMagick. |
+| `image.png` | Selects the original image. |
+| `-crop 128x128` | Crops the image into 128 × 128 pixel tiles. |
+| `+repage` | Resets the virtual canvas information for each tile. |
+| `+adjoin` | Saves the tiles as separate image files. |
+| `tile_%d.png` | Assigns a numbered filename to each tile. |
+
+### Step 5 — Locate the Separated Images
+
+The separated images will appear in the same folder as the original image.
+
+For example:
+
+```text
+Downloads/
+├── image.png
+├── tile_0.png
+├── tile_1.png
+├── tile_2.png
+└── tile_3.png
+```
+
+The number of generated images depends on the dimensions of the original image.
+
+### Using Different Tile Sizes
+
+The 128 × 128 pixel tile size is used in the Restaurant Tycoon 3 example. Other games or assets may use different dimensions.
+
+For example, if the individual images are 64 × 64 pixels, use:
+
+```cmd
+magick image.png -crop 64x64 +repage +adjoin tile_%d.png
+```
+
+Change the dimensions after `-crop` to match the size of each individual tile.
+
+**Note:** This method works best when the original image is arranged in a regular grid. It does not automatically detect the boundaries of irregularly positioned images.
+
+### Credits
+
+This image separation method was shared by Dave, using the open-source ImageMagick project.
 
 ---
 

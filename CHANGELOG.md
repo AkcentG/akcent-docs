@@ -12,6 +12,23 @@ No unreleased changes yet.
 
 ---
 
+## [1.2.9] - 2026-12-26
+
+### Added
+- Added a guide for separating combined image assets into individual tiles using ImageMagick.
+- Added step-by-step instructions for separating Restaurant Tycoon 3 image assets.
+- Added examples for different tile dimensions.
+- Added links to the official ImageMagick website and GitHub repository.
+- Added a Separating Images shortcut to the Reference Library's Quick Reference section.
+- Added an explanation of the ImageMagick command and its individual arguments.
+- Updated Credits
+
+### Credits
+- Credited Dave for sharing the Restaurant Tycoon 3 image separation method.
+- Dawn for suggesting v1.2.8
+
+---
+
 ## [1.2.8] - 2026-12-16
 
 ### Added
@@ -267,7 +284,9 @@ The first public release of **Akcent Docs**.
 
 | Version | Status | Release Date | Description |
 |---|---|---|---|
-| **1.2.7** | ✅ Released | 2026-12-06 | Image uploading and implementation guides |
+| **1.2.9** | ✅ Current | 2026-12-26 | Image separation using ImageMagick |
+| **1.2.8** | 📦 Stable | 2026-12-16 | Wiki Module Information guides |
+| **1.2.7** | 📦 Stable  | 2026-12-06 | Image uploading and implementation guides |
 | **1.2.6** | 📦 Stable | 2026-12-03 | Image Sourcing Guides |
 | **1.2.5** | 📦 Stable | 2026-11-29 | SEO improvements and documentation updates |
 | **1.2.4** | 📦 Stable | 2026-10-11 | Page entrance animation and code-block copy button styling |
@@ -344,7 +363,7 @@ The first public release of **Akcent Docs**.
 - ✅ Completed production build and release preparation.
 - ✅ Released v1.2.7.
 
-### Version 1.2.8 — Planned
+### Version 1.2.8 — Released
 
 #### Wiki Module Information
 - ✅ Added a guide for adding items to `Module:BuildItems`.
@@ -352,9 +371,16 @@ The first public release of **Akcent Docs**.
 - ✅ Added a guide for editing country and event entries in `Module:Country_Data`.
 - ✅ Included relevant examples and links to the source modules.
 
-### Version 1.2.9 — To Be Determined
-- ⬜ Reserve this release for additional information and documentation improvements.
-- ⬜ Finalise the release scope during development planning.
+### Version 1.2.9 — Released
+
+#### Separating Images
+- ✅ Added an ImageMagick guide for separating combined image assets.
+- ✅ Added step-by-step instructions for Restaurant Tycoon 3 image separation.
+- ✅ Included examples for different tile dimensions.
+- ✅ Added an explanation of the ImageMagick command.
+- ✅ Added official ImageMagick resource links.
+- ✅ Updated the Reference Library and Quick Reference.
+- ✅ Credited Dave for sharing the method.
 
 ### Version 1.3.0 — Planned
 
